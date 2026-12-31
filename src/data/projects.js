@@ -1,0 +1,36 @@
+export const projects = [
+  [
+    "Kitchen 27",
+    "A restaurant platform with table reservations, online ordering and separate staff and admin permissions.",
+    "Django React PostgreSQL",
+    "Web",
+    "kitchen-27.png",
+    "Restraunt_Website",
+    "https://restraunt-website-neon.vercel.app/",
+  ],
+  [
+    "Apex Predator",
+    "A survival game built in 60 hours for the MMUraculous Game Jam, with adaptive difficulty and a global leaderboard.",
+    "Godot GDScript Node.js PostgreSQL",
+    "Games",
+    "apex-predator.gif",
+    "Apex-Predator",
+    "https://umar329.itch.io/apex-predator",
+  ],
+  [
+    "PipePulse",
+    "Defend the centre against incoming projectiles across ten levels or compete in endless mode.",
+    "Java Processing",
+    "Games",
+    "pipe-pulse.gif",
+    "pipe-pulse",
+  ],
+  [
+    "Zombie Siege",
+    "A real-time defence game with dynamic enemy spawns, collision detection and distinct zombie behaviours.",
+    "Java Processing",
+    "Games",
+    "zombie-siege.gif",
+    "zombie-shooter",
+  ],
+];
